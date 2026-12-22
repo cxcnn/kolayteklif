@@ -1,6 +1,6 @@
-# Kolay Teklif
+# Teklifo
 
-Kolay Teklif uygulamasının gizlilik politikası ve destek sayfaları.
+Teklifo uygulamasının gizlilik politikası ve destek sayfaları.
 
 | Dil | Gizlilik politikası | Destek |
 |---|---|---|
